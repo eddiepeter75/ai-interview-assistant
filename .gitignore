@@ -1,0 +1,4 @@
+interview_context/
+*.pyc
+__pycache__/
+.env
